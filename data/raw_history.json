@@ -116508,5 +116508,162 @@
     "is_closed": true,
     "date_posted": "2026-09-30",
     "source": "vanshb03"
+  },
+  {
+    "company": "TTM Technologies",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Syracuse, NY"
+    ],
+    "link": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Software-Engineering-Intern---Summer-2027_R18253",
+    "is_closed": false,
+    "date_posted": "2026-11-06",
+    "source": "simplify"
+  },
+  {
+    "company": "PayPal",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Austin, TX",
+      "San Jose, CA",
+      "Chicago, IL",
+      "Omaha, NE",
+      "Scottsdale, AZ"
+    ],
+    "link": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
+    "is_closed": false,
+    "date_posted": "2026-11-05",
+    "source": "simplify"
+  },
+  {
+    "company": "PayPal",
+    "role": "Mobile Engineer Intern",
+    "locations": [
+      "Austin, TX",
+      "San Jose, CA",
+      "Chicago, IL",
+      "Omaha, NE",
+      "Scottsdale, AZ"
+    ],
+    "link": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
+    "is_closed": false,
+    "date_posted": "2026-11-05",
+    "source": "simplify"
+  },
+  {
+    "company": "PayPal",
+    "role": "Machine Learning Engineer PhD Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "link": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579",
+    "is_closed": false,
+    "date_posted": "2026-11-05",
+    "source": "simplify"
+  },
+  {
+    "company": "PayPal",
+    "role": "Data Scientist Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "link": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
+    "is_closed": false,
+    "date_posted": "2026-11-05",
+    "source": "simplify"
+  },
+  {
+    "company": "PayPal",
+    "role": "Machine Learning Engineer Intern",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "link": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+    "is_closed": false,
+    "date_posted": "2026-11-05",
+    "source": "simplify"
+  },
+  {
+    "company": "Pinterest",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "United States"
+    ],
+    "link": "https://go.vansh.nyc/1M4?s=y",
+    "is_closed": false,
+    "date_posted": "2026-11-28",
+    "source": "vanshb03"
+  },
+  {
+    "company": "TTM Technologies",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Syracuse",
+      "NY"
+    ],
+    "link": "https://go.vansh.nyc/1M5?s=y",
+    "is_closed": false,
+    "date_posted": "2026-11-05",
+    "source": "vanshb03"
+  },
+  {
+    "company": "RTX",
+    "role": "FPGA Electrical Engineer Intern",
+    "locations": [
+      "El Segundo",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-24",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Northrop Grumman",
+    "role": "Cybersecurity Intern",
+    "locations": [
+      "Linthicum",
+      "MD"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-24",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Highgate",
+    "role": "Data Services Intern",
+    "locations": [
+      "Irving",
+      "TX"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-06",
+    "source": "vanshb03"
+  },
+  {
+    "company": "GM Financial",
+    "role": "Data Engineer Intern",
+    "locations": [
+      "Arlington",
+      "TX"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-10-28",
+    "source": "vanshb03"
+  },
+  {
+    "company": "ASML",
+    "role": "Software Development Engineer in Test Intern",
+    "locations": [
+      "San Diego",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-10-28",
+    "source": "vanshb03"
   }
 ]
