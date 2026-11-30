@@ -1,7 +1,7 @@
 # Summer 2027 Tech Internships
 
-> *Showing active listings from the last **30 days** (since `2026-10-30`).*  
-> *Last updated: `2026-11-29 15:15 UTC`*
+> *Showing active listings from the last **30 days** (since `2026-10-31`).*  
+> *Last updated: `2026-11-30 18:41 UTC`*
 
 > **Note:** This repository is an automated aggregator and deduplicator. Sourcing and curation credit belongs to:
 > - [sndsh404/summer-2027-internships](https://github.com/sndsh404/summer-2027-internships)
@@ -10,6 +10,28 @@
 
 | Date Posted | Company | Job Title | Locations | Application Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-30 | **Trimble** | Firmware Engineering Intern | Dayton, OH | [Apply](https://go.vansh.nyc/1Mn?s=y) |
+| 2026-11-30 | **Thrivent** | Junior Associate Software Engineer Intern | Remote, United States | [Apply](https://go.vansh.nyc/1Mq?s=y) |
+| 2026-11-30 | **Sallie Mae** | Analytics Intern | Newark, DE | [Apply](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738) |
+| 2026-11-30 | **S&T Bank** | Analytics Intern - Commercial Banking | United States | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801) |
+| 2026-11-30 | **S&T Bank** | Analytics Intern - Consumer Banking | United States | [Apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802) |
+| 2026-11-30 | **RTX** | Software Developer Intern | Tewksbury, MA | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492) |
+| 2026-11-30 | **RTX** | Software Development Intern | Tewksbury, MA | [Apply](https://go.vansh.nyc/1Mf?s=y) |
+| 2026-11-30 | **Nightwing** | Cyber Engineering Intern | Greenville, SC | [Apply](https://go.vansh.nyc/1Mj?s=y) |
+| 2026-11-30 | **NJM Insurance Group** | IT Workday Technical Intern | Trenton, NJ | [Apply](https://go.vansh.nyc/1Mh?s=y) |
+| 2026-11-30 | **Keysight Technologies** | R&D Software Engineer Intern, AI Developer Tooling | Colorado Springs, CO | [Apply](https://go.vansh.nyc/1Mp?s=y) |
+| 2026-11-30 | **Johns Hopkins Applied Physics Laboratory** | Engineer/Analyst Intern - ISRT and BMC2 Applications | Laurel, MD | [Apply](https://careers.jhuapl.edu/jobs/60678&lang=en-us) |
+| 2026-11-30 | **Johns Hopkins Applied Physics Laboratory** | Engineer/Analyst Intern, ISRT and BMC2 Applications | Laurel, MD | [Apply](https://go.vansh.nyc/1Mg?s=y) |
+| 2026-11-30 | **Jabil** | Cybersecurity Incident Response (CIRT) Intern | St. Petersburg, FL, Tampa *(+1 more)* | [Apply](https://go.vansh.nyc/1Ml?s=y) |
+| 2026-11-30 | **Garmin** | Embedded Software Engineer Intern, Audio Products | Portland, OR | [Apply](https://go.vansh.nyc/1Mo?s=y) |
+| 2026-11-30 | **Conning** | Investment Data Analyst Intern | Hartford, CT | [Apply](https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) |
+| 2026-11-30 | **Cisco** | Data Engineer I Intern | Research Triangle Park, NC | [Apply](https://go.vansh.nyc/1Mm?s=y) |
+| 2026-11-30 | **Bank of Montreal** | Regulatory Data Analyst Co-op Intern | Chicago, IL | [Apply](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
+| 2026-11-29 | **Trimble** | Software Engineering Intern | Lake Oswego, OR | [Apply](https://go.vansh.nyc/1Mb?s=y) |
+| 2026-11-29 | **Sandia National Laboratories** | Undergraduate Cyber Security Initiatives Intern | Albuquerque, NM | [Apply](https://go.vansh.nyc/1M9?s=y) |
+| 2026-11-29 | **Sallie Mae** | Analytics Intern | Newark, DE | [Apply](https://go.vansh.nyc/1Mi?s=y) |
+| 2026-11-29 | **Nucor** | Software Engineer Intern | Rock Hill, SC | [Apply](https://go.vansh.nyc/1Mc?s=y) |
+| 2026-11-28 | **Micron Technology** | Product Development AI Intern | Boise, ID | [Apply](https://go.vansh.nyc/1Ma?s=y) |
 | 2026-11-28 | **Applied Materials** | Data Analyst Intern | Santa Clara, CA | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) |
 | 2026-11-27 | **Citi** | Markets Analyst Intern, Quantitative Analysis | New York, NY, NY | [Apply](https://go.vansh.nyc/1LL?s=y) |
 | 2026-11-26 | **Waymo** | Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation | Mountain View, CA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8415223) |
@@ -25,6 +47,7 @@
 | 2026-11-26 | **SambaNova Systems** | Physical Design Engineer Intern | Austin, TX, San Jose, CA | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271338004) |
 | 2026-11-26 | **SambaNova Systems** | Post-Silicon Validation Engineer Intern | Austin, TX, San Jose, CA | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) |
 | 2026-11-26 | **Richmond National** | Cyber Security Intern | Glen Allen, VA | [Apply](https://go.vansh.nyc/1Lu?s=y) |
+| 2026-11-26 | **OpenSesame** | Software Engineer Intern | Remote in USA | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272) |
 | 2026-11-26 | **OpenSesame** | Product Intern | Remote in USA | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418204) |
 | 2026-11-26 | **ManTech** | C++ Developer Intern | Lexington Park, MD | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67268) |
 | 2026-11-26 | **Jack Henry** | Enterprise Pricing & Data Analytics Intern | Allen, TX, Birmingham, AL, Monett, MO *(+3 more)* | [Apply](https://jackhenry.avature.net/careers/JobDetail/17682) |
@@ -52,7 +75,7 @@
 | 2026-11-25 | **SambaNova** | Machine Learning Engineer Intern | Austin, TX, San Jose *(+1 more)* | [Apply](https://go.vansh.nyc/1Jr?s=y) |
 | 2026-11-25 | **Revvity** | Software Engineering Intern, In Vivo Imaging | Morrisville, NC | [Apply](https://go.vansh.nyc/1KR?s=y) |
 | 2026-11-25 | **QuEra Computing** | Technical Product Management Intern | Boston, MA | [Apply](https://go.vansh.nyc/1JY?s=y) |
-| 2026-11-25 | **OpenSesame** | Software Engineering Intern | Remote, United States, Remote in USA | [Apply](https://go.vansh.nyc/1K5?s=y) |
+| 2026-11-25 | **OpenSesame** | Software Engineering Intern | Remote, United States | [Apply](https://go.vansh.nyc/1K5?s=y) |
 | 2026-11-25 | **NVIDIA** | Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) |
 | 2026-11-25 | **NVIDIA** | AI and Quant Devtech Engineering Intern | Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517) |
 | 2026-11-25 | **NVIDIA** | Product Management MBA Intern - GenAI Data Strategy | Santa Clara, CA, United States | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639) |
@@ -76,7 +99,6 @@
 | 2026-11-25 | **Draper** | Cyber Effects Engineering Intern | Cambridge, MA | [Apply](https://go.vansh.nyc/1Jv?s=y) |
 | 2026-11-25 | **Docusign** | Product Manager Intern | Seattle, WA, San Francisco *(+1 more)* | [Apply](https://go.vansh.nyc/1JC?s=y) |
 | 2026-11-25 | **Digital Control** | Software Engineering Intern | Kent, WA | [Apply](https://go.vansh.nyc/1K0?s=y) |
-| 2026-11-25 | **Digital Control** | Software Engineer Intern | Kent, WA | [Apply](https://go.vansh.nyc/1JO?s=y) |
 | 2026-11-25 | **Danaher Corporation** | IT Data Analyst Intern | Brea, CA | [Apply](https://go.vansh.nyc/1K9?s=y) |
 | 2026-11-25 | **Danaher Corporation** | Software Engineering Intern | Chaska, MN | [Apply](https://go.vansh.nyc/1Jy?s=y) |
 | 2026-11-25 | **Coinbase** | Security Engineer Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/1Ju?s=y) |
@@ -281,6 +303,7 @@
 | 2026-11-22 | **CAS** | Technology Intern, Development Operations | Columbus, OH | [Apply](https://go.vansh.nyc/1GH?s=y) |
 | 2026-11-22 | **Barclays** | Markets Quantitative Analyst Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/1LV?s=y) |
 | 2026-11-22 | **Artefact** | AI Engineer Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/1Gz?s=y) |
+| 2026-11-22 | **Artefact** | AI Engineering Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/1I4?s=y) |
 | 2026-11-22 | **Artefact** | AI Builder Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/1J4?s=y) |
 | 2026-11-22 | **Aon** | IT / Cybersecurity Engineer Intern | Chicago, IL | [Apply](https://go.vansh.nyc/1H4?s=y) |
 | 2026-11-22 | **AMD** | BIOS Engineering Co-op | Austin, TX | [Apply](https://careers.amd.com/jobs/90475&lang=en-us) |
@@ -629,7 +652,6 @@
 | 2026-11-17 | **State Street** | Data Scientist Intern - Data Scientist | Boston, MA | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management---Data-Scientist---Summer-Internship-2027_R-801213) |
 | 2026-11-17 | **Starwood Capital Group** | Data Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/1BK?s=y) |
 | 2026-11-17 | **Starwood Capital Group** | Agentic Engineering Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/1BL?s=y) |
-| 2026-11-17 | **ServiceNow** | Forward Deployed Solution Engineer Intern | Santa Clara, CA, New York, NY | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000161936020) |
 | 2026-11-17 | **ServiceNow** | Inbound Product Manager Intern | San Diego, CA | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000161885234) |
 | 2026-11-17 | **Sedaro** | DevOps Intern | Arlington, VA | [Apply](https://go.vansh.nyc/1Be?s=y) |
 | 2026-11-17 | **Sedaro** | Compiler Intern, Simulator | Arlington, VA | [Apply](https://go.vansh.nyc/1Ba?s=y) |
@@ -651,6 +673,7 @@
 | 2026-11-17 | **Motorola Solutions** | RFIC Design Engineer Intern | Schaumburg, IL, Plantation, FL | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Summer-2027-Internship---RFIC-Design-Engineer_R70731) |
 | 2026-11-17 | **Mom's Meals** | Software Quality Assurance (QA) Intern | Ankeny, IA | [Apply](https://go.vansh.nyc/1Fk?s=y) |
 | 2026-11-17 | **Microsoft** | Research Intern, Firmware Security | Redmond, WA | [Apply](https://go.vansh.nyc/1BR?s=y) |
+| 2026-11-17 | **McKesson** | CMM Technology Intern | Columbus, OH | [Apply](https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549) |
 | 2026-11-17 | **Marvell** | MS AI Infrastructure Engineer Intern | Santa Clara, CA | [Apply](https://go.vansh.nyc/1Cp?s=y) |
 | 2026-11-17 | **Marvell** | AI Infrastructure Engineer Intern | Santa Clara, CA | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829) |
 | 2026-11-17 | **Lumentum** | SW Developer Support Intern, Program Management Office | San Jose, CA | [Apply](https://go.vansh.nyc/1BA?s=y) |
@@ -1065,6 +1088,7 @@
 | 2026-11-11 | **AeroVironment** | Software Engineering Intern | Lawrence, KS | [Apply](https://go.vansh.nyc/1vd?s=y) |
 | 2026-11-11 | **Addepar** | AI Engineer Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927543002) |
 | 2026-11-11 | **Addepar** | Software Engineer Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927531002) |
+| 2026-11-11 | **Addepar** | Data Engineer Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8910327002) |
 | 2026-11-10 | **onsemi** | AI & Data Analytics Intern | Scottsdale, AZ | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507010) |
 | 2026-11-10 | **Zotec Partners** | Software Engineer Intern, RCI | Carmel, IN | [Apply](https://go.vansh.nyc/1vo?s=y) |
 | 2026-11-10 | **Zotec Partners** | Software Engineer Intern | Carmel, IN | [Apply](https://go.vansh.nyc/1vp?s=y) |
@@ -1297,6 +1321,7 @@
 | 2026-11-08 | **Philadelphia Gas Works** | Data and Analytics Intern | Philadelphia, PA | [Apply](https://go.vansh.nyc/1ti?s=y) |
 | 2026-11-08 | **National Interstate Insurance** | Data Scientist Intern | Lakeland, FL | [Apply](https://go.vansh.nyc/1ni?s=y) |
 | 2026-11-08 | **NBCUniversal** | Technology Intern, NBC News Group | New York, NY, NY | [Apply](https://go.vansh.nyc/1os?s=y) |
+| 2026-11-08 | **General Dynamics Mission Systems** | Software Engineer Intern | Manassas, VA | [Apply](https://go.vansh.nyc/1pI?s=y) |
 | 2026-11-08 | **General Dynamics Mission Systems** | Full-Stack Software Engineer Intern | Chantilly, VA, Pittsfield *(+3 more)* | [Apply](https://go.vansh.nyc/1om?s=y) |
 | 2026-11-08 | **General Dynamics Mission Systems** | Full-Stack Application Development Intern | Chantilly, VA, Pittsfield *(+3 more)* | [Apply](https://go.vansh.nyc/1on?s=y) |
 | 2026-11-08 | **Ecmtek** | Developer Intern, Python Development | Nashville, TN | [Apply](https://go.vansh.nyc/1pE?s=y) |
@@ -1311,8 +1336,8 @@
 | 2026-11-07 | **Tinder** | Data Scientist Intern | San Francisco, CA | [Apply](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff/apply) |
 | 2026-11-07 | **Tinder** | Machine Learning Engineer Intern | Palo Alto, CA | [Apply](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply) |
 | 2026-11-07 | **TikTok** | Data Operations Intern | Los Angeles, CA | [Apply](https://lifeattiktok.com/search/7704912455690504453) |
-| 2026-11-07 | **The New York Times** | Frontend Engineer Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751909005) |
-| 2026-11-07 | **The New York Times** | iOS Engineer Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751919005) |
+| 2026-11-07 | **The New York Times** | Backend Engineer Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751973005) |
+| 2026-11-07 | **The New York Times** | Android Engineer Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751917005) |
 | 2026-11-07 | **Tesla** | Software Engineer Intern - SI Reinforcement Learning | Palo Alto, CA | [Apply](https://www.tesla.com/careers/search/job/289241) |
 | 2026-11-07 | **Springs Window Fashions** | Textile Engineering Analytics & Software Intern | Middleton, WI | [Apply](https://go.vansh.nyc/1me?s=y) |
 | 2026-11-07 | **Springs Window Fashions** | Software Engineering Intern | Long Island City, NY | [Apply](https://go.vansh.nyc/1mf?s=y) |
@@ -1365,7 +1390,6 @@
 | 2026-11-06 | **T-Mobile** | AI Strategist Intern | Bellevue, WA | [Apply](https://go.vansh.nyc/1l9?s=y) |
 | 2026-11-06 | **T-Mobile** | Software Engineer Intern, HR Data Products | Bellevue, WA | [Apply](https://go.vansh.nyc/1kD?s=y) |
 | 2026-11-06 | **T-Mobile** | Data Engineering Intern | Frisco, TX, Atlanta *(+1 more)* | [Apply](https://go.vansh.nyc/1kE?s=y) |
-| 2026-11-06 | **T-Mobile** | Software Engineering Intern | Bellevue, WA | [Apply](https://go.vansh.nyc/1kB?s=y) |
 | 2026-11-06 | **T-Mobile** | AI Engineering Intern | Bellevue, WA | [Apply](https://go.vansh.nyc/1kC?s=y) |
 | 2026-11-06 | **State Farm** | P&C Actuarial & Underwriting Modeling Intern - Data Scientist | Tempe, AZ, Dunwoody, GA, Richardson, TX *(+1 more)* | [Apply](https://jobs.statefarm.com/jobs/46227&lang=en-us) |
 | 2026-11-06 | **Spectrum Control** | Engineering Co-op | Philadelphia, PA | [Apply](https://spectrumcontrol.wd1.myworkdayjobs.com/spectrumcontrol/job/Philadelphia-PA/Engineering-Co-Op_JR101547) |
@@ -1442,7 +1466,6 @@
 | 2026-11-05 | **Vizient** | Product Operations Internship - Metrics & Reporting | Irving, TX | [Apply](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1) |
 | 2026-11-05 | **Veryable** | Platform Engineer Intern | Dallas, TX | [Apply](https://go.vansh.nyc/1ip?s=y) |
 | 2026-11-05 | **V2X** | AI Engineering Intern | Indianapolis, IN | [Apply](https://go.vansh.nyc/1jH?s=y) |
-| 2026-11-05 | **V2X** | AI Engineer Intern | Indianapolis, IN | [Apply](https://go.vansh.nyc/1jI?s=y) |
 | 2026-11-05 | **Two Six Technologies** | Research Intern | Dayton, OH | [Apply](https://go.vansh.nyc/1jx?s=y) |
 | 2026-11-05 | **Trinzic** | Defense & Intel Software Engineer Intern | Orlando, FL, King of Prussia, PA, Colorado Springs, CO *(+8 more)* | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Software-Engineering-Internship_R3001235) |
 | 2026-11-05 | **Trinzic** | Defense & Intel Computer Science Intern | Orlando, FL, King of Prussia, PA, Colorado Springs, CO *(+8 more)* | [Apply](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/Defense---Intel--D-I----Computer-Science-Internship_R3001231-1) |
@@ -1462,7 +1485,6 @@
 | 2026-11-05 | **Tencent** | Site Reliability Engineer (SRE) Intern, AI Infrastructure | Palo Alto, CA | [Apply](https://go.vansh.nyc/1hQ?s=y) |
 | 2026-11-05 | **TTM Technologies** | Software Engineer Intern | Syracuse, NY | [Apply](https://go.vansh.nyc/1M5?s=y) |
 | 2026-11-05 | **T-Mobile** | Software Engineer Intern | Atlanta, GA | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ380650) |
-| 2026-11-05 | **T-Mobile** | Software Engineering Intern | Overland Park, KS | [Apply](https://go.vansh.nyc/1kt?s=y) |
 | 2026-11-05 | **T-Mobile** | Software Engineer Intern | Bellevue, WA | [Apply](https://go.vansh.nyc/1mC?s=y) |
 | 2026-11-05 | **State Farm** | Magnet Program Intern | Tempe, AZ | [Apply](https://jobs.statefarm.com/jobs/46301) |
 | 2026-11-05 | **State Farm** | Magnet Program @ University of Illinois Urbana-Champaign Intern | Champaign, IL | [Apply](https://jobs.statefarm.com/jobs/46049) |
@@ -1475,7 +1497,6 @@
 | 2026-11-05 | **Raft Company Website** | Data Engineering Intern | McLean, VA | [Apply](https://go.vansh.nyc/1jU?s=y) |
 | 2026-11-05 | **Raft Company Website** | Full Stack Engineering Intern | McLean, VA | [Apply](https://go.vansh.nyc/1jS?s=y) |
 | 2026-11-05 | **Raft Company Website** | DevOps Engineering Intern | McLean, VA | [Apply](https://go.vansh.nyc/1jT?s=y) |
-| 2026-11-05 | **RTX** | Software Engineering Intern | Aurora, CO | [Apply](https://go.vansh.nyc/1jj?s=y) |
 | 2026-11-05 | **RTX** | Systems Security Engineer Intern | Tewksbury, MA | [Apply](https://go.vansh.nyc/1iL?s=y) |
 | 2026-11-05 | **Qualcomm** | Telemetry Firmware, Driver and Tools Developer Intern | Markham | [Apply](https://go.vansh.nyc/1jr?s=y) |
 | 2026-11-05 | **Prospect Equities** | Backend / Frontend Developer Intern | Chicago, IL | [Apply](https://go.vansh.nyc/1ia?s=y) |
@@ -1935,7 +1956,6 @@
 | 2026-11-02 | **Astro Mechanica** | Software Engineer Intern | San Francisco, CA | [Apply](https://jobs.ashbyhq.com/astro-mechanica/740cedb6-3c69-49c2-8662-7997799b8c87/application?embed=true) |
 | 2026-11-02 | **AspenTech** | Software Development Intern, Digital Grid Management | Medina, MN | [Apply](https://go.vansh.nyc/1c7?s=y) |
 | 2026-11-02 | **Applied Materials** | Data Intelligence/Technical Program Manager Intern | Santa Clara, CA | [Apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705) |
-| 2026-11-02 | **American Express** | Undergraduate Program Cybersecurity AI Engineer Intern, Enterprise Technology Services | Phoenix, AZ | [Apply](https://go.vansh.nyc/1dS?s=y) |
 | 2026-11-02 | **AllianceBernstein** | Software Development Intern | Nashville, TN | [Apply](https://go.vansh.nyc/1bY?s=y) |
 | 2026-11-02 | **Allegion** | Software Engineering Intern, DevOps | Carmel, IN, Golden *(+1 more)* | [Apply](https://go.vansh.nyc/1c0?s=y) |
 | 2026-11-02 | **Allegion** | Firmware Engineer Intern, Advanced Development | Indianapolis, IN | [Apply](https://go.vansh.nyc/1c1?s=y) |
@@ -2091,121 +2111,5 @@
 | 2026-10-31 | **Amazon** | Software Engineer Intern - Machine Learning/Automated Reasoning | Boston, MA, Seattle, WA, Austin, TX *(+6 more)* | [Apply](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) |
 | 2026-10-31 | **AeroVect** | Autonomy Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/18I?s=y) |
 | 2026-10-31 | **1st Source** | Information Security Intern | South Bend, IN | [Apply](https://go.vansh.nyc/192?s=y) |
-| 2026-10-30 | **ZipRecruiter** | Software Engineer Intern | Santa Monica, CA | [Apply](https://go.vansh.nyc/13A?s=y) |
-| 2026-10-30 | **Wurl** | Data Science Intern | Remote, United States | [Apply](https://go.vansh.nyc/13z?s=y) |
-| 2026-10-30 | **Wex** | Software Engineer Intern | Remote, United States | [Apply](https://go.vansh.nyc/10z?s=y) |
-| 2026-10-30 | **Western Magnetics** | Software Engineer Intern | South San Francisco, CA | [Apply](https://go.vansh.nyc/13y?s=y) |
-| 2026-10-30 | **West Bend Insurance** | Data Scientist Intern | West Bend, WI | [Apply](https://go.vansh.nyc/13w?s=y) |
-| 2026-10-30 | **West Bend Insurance** | IT Software Engineer Intern | West Bend, WI | [Apply](https://go.vansh.nyc/13x?s=y) |
-| 2026-10-30 | **WebFX** | Web Developer Intern | Harrisburg, PA | [Apply](https://go.vansh.nyc/13v?s=y) |
-| 2026-10-30 | **Waymo** | MS/PhD Intern - Weather Perception | San Francisco, CA | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8335511) |
-| 2026-10-30 | **Wabtec** | LEAD Information Technology Intern | Pittsburgh, PA | [Apply](https://go.vansh.nyc/13u?s=y) |
-| 2026-10-30 | **Vantor** | AI Engineer Intern | Remote, United States | [Apply](https://go.vansh.nyc/13t?s=y) |
-| 2026-10-30 | **VSP Vision** | AI, Agentic & Machine Learning Development Intern - AI, Agentic & Machine Learning Development | Remote in USA | [Apply](https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--AI---Agentic---Machine-Learning-Development_R-10072) |
-| 2026-10-30 | **VSP Vision** | Agentic & Machine Learning Development Intern, AI | Remote, United States | [Apply](https://go.vansh.nyc/113?s=y) |
-| 2026-10-30 | **V2X** | Electrical Engineer Intern | Indianapolis, IN | [Apply](https://careers.gov2x.com/jobs/63854) |
-| 2026-10-30 | **USAFacts** | AI & Software Engineering Intern | Bellevue, WA | [Apply](https://go.vansh.nyc/13s?s=y) |
-| 2026-10-30 | **Toyota Research Institute** | Human Interactive Driving Research Intern - Perception for Driving at the Limits | Los Altos, CA | [Apply](https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply) |
-| 2026-10-30 | **The New York Times** | Backend Engineering Intern, Wirecutter | New York, NY, NY | [Apply](https://go.vansh.nyc/10Y?s=y) |
-| 2026-10-30 | **Tevora** | Cybersecurity Intern, Federal | Fairfax, VA, Irvine *(+1 more)* | [Apply](https://go.vansh.nyc/12b?s=y) |
-| 2026-10-30 | **Tevora** | Cybersecurity Intern, Healthcare | Irvine, CA, Fairfax *(+1 more)* | [Apply](https://go.vansh.nyc/12c?s=y) |
-| 2026-10-30 | **Tevora** | Cybersecurity Intern, Payments | Fairfax, VA, Irvine *(+1 more)* | [Apply](https://go.vansh.nyc/12d?s=y) |
-| 2026-10-30 | **Tevora** | Cybersecurity Intern, Solutions | Irvine, CA, Fairfax *(+1 more)* | [Apply](https://go.vansh.nyc/12e?s=y) |
-| 2026-10-30 | **Tevora** | Cybersecurity Intern, Threat | Irvine, CA, Fairfax *(+1 more)* | [Apply](https://go.vansh.nyc/12f?s=y) |
-| 2026-10-30 | **TensorWave** | Software Engineering Intern | Las Vegas, NV | [Apply](https://go.vansh.nyc/13q?s=y) |
-| 2026-10-30 | **Symbotic** | Customer Success Intern | Wilmington, MA | [Apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Customer-Success_R8234) |
-| 2026-10-30 | **Students Plus Startups** | Vroom Power Software Engineering Intern | San Antonio, TX | [Apply](https://go.vansh.nyc/12s?s=y) |
-| 2026-10-30 | **Stratolaunch** | Manufacturing Systems & Data Intern - Systems | Mojave, CA | [Apply](https://job-boards.greenhouse.io/stratolaunch/jobs/5467824008) |
-| 2026-10-30 | **Sophinea** | Mobile App Developer Intern | Manassas, VA | [Apply](https://go.vansh.nyc/11a?s=y) |
-| 2026-10-30 | **Snowflake** | Product Management Intern | Menlo Park, CA | [Apply](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf/application?embed=true) |
-| 2026-10-30 | **Sierra Nevada Corporation** | Firmware Engineering Intern | Folsom, CA | [Apply](https://go.vansh.nyc/10G?s=y) |
-| 2026-10-30 | **ShopBack** | Software Engineer Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/13o?s=y) |
-| 2026-10-30 | **ShopBack** | Software Engineer Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/13p?s=y) |
-| 2026-10-30 | **Samsung Semiconductor** | SRAM Design Engineer Intern | San Jose, CA | [Apply](https://go.vansh.nyc/10P?s=y) |
-| 2026-10-30 | **Salesforce** | AI Labs Intern, Emerging Talent | San Francisco, CA, Seattle *(+1 more)* | [Apply](https://go.vansh.nyc/10J?s=y) |
-| 2026-10-30 | **Rhoda AI** | Software Engineer Intern, Rhoda Platform | Mountain View, CA | [Apply](https://go.vansh.nyc/13n?s=y) |
-| 2026-10-30 | **Relling** | Robotics Software Engineering Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/13m?s=y) |
-| 2026-10-30 | **Range** | Software Engineering Intern | McLean, VA | [Apply](https://go.vansh.nyc/13l?s=y) |
-| 2026-10-30 | **Powertown** | Machine Learning Engineer Intern | Boston, MA | [Apply](https://go.vansh.nyc/13k?s=y) |
-| 2026-10-30 | **Patreon** | Software Engineering Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/13j?s=y) |
-| 2026-10-30 | **Path Robotics** | Machine Learning & Robotics Intern | Columbus, OH | [Apply](https://boards.greenhouse.io/pathrobotics/jobs/8924241002) |
-| 2026-10-30 | **Parallel Systems** | Product Management Intern | Los Angeles, CA | [Apply](https://go.vansh.nyc/13i?s=y) |
-| 2026-10-30 | **Overland AI** | Software Engineering Intern | Seattle, WA | [Apply](https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e) |
-| 2026-10-30 | **One Robot** | Machine Learning Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/13h?s=y) |
-| 2026-10-30 | **Obsidian Entertainment** | Gameplay Engineer Intern | Irvine, CA | [Apply](https://go.vansh.nyc/119?s=y) |
-| 2026-10-30 | **Northrop Grumman** | Systems Engineer Intern | Woodland Hills, LA | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Woodland-Hills/XMLNAME-2027-Systems-Engineer-Intern---Woodland-Hills-CA_R10249319-1) |
-| 2026-10-30 | **Northrop Grumman** | Data Scientist Intern, Product Support | San Diego, CA | [Apply](https://go.vansh.nyc/125?s=y) |
-| 2026-10-30 | **Northrop Grumman** | Data Scientist Intern - Product Support | San Diego, CA | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Intern-Product-Support---Data-Scientist_R10258679) |
-| 2026-10-30 | **Nordson** | Software Engineering Intern | East Providence, RI | [Apply](https://go.vansh.nyc/13g?s=y) |
-| 2026-10-30 | **Nissan** | Procurement Transformation Intern | Franklin, TN | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Procurement-Transformation---Summer-2027---Franklin--TN_R00214279) |
-| 2026-10-30 | **Nissan** | Purchasing Transformation Intern | Franklin, TN | [Apply](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Purchasing-Transformation-Intern---Summer-2027---Franklin--TN_R00214282) |
-| 2026-10-30 | **Nintendo** | Software Engineer Intern - Connectivity | Redmond, WA | [Apply](https://careers.nintendo.com/?gh_jid=4472147009) |
-| 2026-10-30 | **Newmont** | Resource Modeling Intern | Denver, CO | [Apply](https://jobs.newmont.com/us/en/job/45053) |
-| 2026-10-30 | **New York ISO** | IT Software Development Intern | Rensselaer, NY | [Apply](https://go.vansh.nyc/13f?s=y) |
-| 2026-10-30 | **NVIDIA** | Enterprise Platform Technical Marketing Engineer Intern | Santa Clara, CA | [Apply](https://go.vansh.nyc/12a?s=y) |
-| 2026-10-30 | **Modernizing Medicine** | Software Engineering Intern | Boca Raton, FL | [Apply](https://go.vansh.nyc/13e?s=y) |
-| 2026-10-30 | **Midland States Bank** | Security Analyst Intern | St. Louis, MO | [Apply](https://go.vansh.nyc/13d?s=y) |
-| 2026-10-30 | **Loft Orbital** | Test Engineering Intern - Test Engineering | Golden, CO | [Apply](https://jobs.lever.co/loftorbital/be396d08-738d-4f3d-bea4-cbbdc88c3db9/apply) |
-| 2026-10-30 | **Life Fitness** | IT Intern | Rosemont, IL | [Apply](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/IT-Intern_JR-025323) |
-| 2026-10-30 | **Laminar** | Technical Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/13c?s=y) |
-| 2026-10-30 | **Klaviyo** | Software Engineer Intern | Boston, MA | [Apply](https://go.vansh.nyc/1mK?s=y) |
-| 2026-10-30 | **Keenfinity** | Software Engineering Intern | Lincoln, NE | [Apply](https://go.vansh.nyc/139?s=y) |
-| 2026-10-30 | **KLA** | Software Engineering Intern, C++ and Unix | Milpitas, CA | [Apply](https://go.vansh.nyc/13b?s=y) |
-| 2026-10-30 | **John D. and Catherine T. MacArthur Foundation** | Evaluation & Learning Intern | Chicago, IL | [Apply](https://macfound.wd1.myworkdayjobs.com/MAC_FOUND_EXT_CAREERS/job/Chicago-Office/Evaluation---Learning-Intern---Summer-2027_REQ-000362) |
-| 2026-10-30 | **Ixian Robotics** | Software Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/138?s=y) |
-| 2026-10-30 | **Iridium Communications** | Software Engineering Intern | McLean, VA, Tempe *(+3 more)* | [Apply](https://go.vansh.nyc/137?s=y) |
-| 2026-10-30 | **Intercontinental Exchange** | Software Engineering Intern | Jacksonville, FL | [Apply](https://go.vansh.nyc/132?s=y) |
-| 2026-10-30 | **Intercontinental Exchange** | Software Developer Intern | Jacksonville, FL | [Apply](https://go.vansh.nyc/133?s=y) |
-| 2026-10-30 | **Intercontinental Exchange** | Agentic AI Data Science Intern | Jacksonville, FL | [Apply](https://go.vansh.nyc/134?s=y) |
-| 2026-10-30 | **Intercontinental Exchange** | Software Development Engineer in Test Intern | Atlanta, GA | [Apply](https://go.vansh.nyc/135?s=y) |
-| 2026-10-30 | **Intercontinental Exchange** | Cybersecurity Architect Intern | Atlanta, GA | [Apply](https://go.vansh.nyc/136?s=y) |
-| 2026-10-30 | **Instead** | Software Engineering Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/12Y?s=y) |
-| 2026-10-30 | **IDEMIA** | Cybersecurity Intern | Remote, United States | [Apply](https://go.vansh.nyc/12V?s=y) |
-| 2026-10-30 | **IDEMIA** | Software Engineering Intern, Enrollment and Credentialing Services | Brentwood, TN | [Apply](https://go.vansh.nyc/12X?s=y) |
-| 2026-10-30 | **Hyster-Yale Materials Handling** | Business Analytics Intern | Greenville, NC | [Apply](https://hysteryale.wd1.myworkdayjobs.com/hyster-yalecareers/job/HY-US-Greenville-NC-Headquarters/Summer-2027-Business-Analytics-Intern_R8539) |
-| 2026-10-30 | **Hewlett Packard Enterprise** | Software Engineering Intern | Sunnyvale, CA | [Apply](https://go.vansh.nyc/111?s=y) |
-| 2026-10-30 | **Golden Analytics** | Software Engineer Intern | Bellevue, WA | [Apply](https://ats.rippling.com/golden/jobs/2ba326f7-9259-47df-9f54-bef4ce5c5fb5) |
-| 2026-10-30 | **GlobalFoundries** | Device Engineering Intern - Silicon Photonics | Malta, NY | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263) |
-| 2026-10-30 | **Genesis Molecular AI** | Software Engineer Intern | San Mateo, CA | [Apply](https://go.vansh.nyc/12U?s=y) |
-| 2026-10-30 | **General Motors** | Research and Development Intern - Vehicle Health Management | Warren, MI | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Vehicle-Health-Management_JR-202622258) |
-| 2026-10-30 | **General Intuition & Medal** | Technical Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/12T?s=y) |
-| 2026-10-30 | **General Dynamics Mission Systems** | DevOps Engineer Intern | Pittsburgh, PA | [Apply](https://go.vansh.nyc/12S?s=y) |
-| 2026-10-30 | **GardaWorld** | Infrastructure Engineer Intern | Wayzata, MN | [Apply](https://go.vansh.nyc/10Z?s=y) |
-| 2026-10-30 | **GTI Energy** | Data Science Intern | Des Plaines, IL | [Apply](https://go.vansh.nyc/12t?s=y) |
-| 2026-10-30 | **GM financial** | Data Engineer Intern | Arlington, TX | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261197) |
-| 2026-10-30 | **GCM Grosvenor** | Cybersecurity Intern | Chicago, IL | [Apply](https://go.vansh.nyc/10U?s=y) |
-| 2026-10-30 | **First Citizens BancShares** | AI Innovation Intern | Raleigh, NC | [Apply](https://go.vansh.nyc/129?s=y) |
-| 2026-10-30 | **Firework** | Data Engineer Intern | San Mateo, CA | [Apply](https://go.vansh.nyc/11I?s=y) |
-| 2026-10-30 | **FedEx** | Data Science Intern | Memphis, TN | [Apply](https://go.vansh.nyc/13Z?s=y) |
-| 2026-10-30 | **Farmers Mutual Hail** | Software Developer Intern | West Des Moines, IA | [Apply](https://go.vansh.nyc/12R?s=y) |
-| 2026-10-30 | **Economy Polymers & Chemicals** | AI & Business Systems Automation Intern | Houston, TX | [Apply](https://go.vansh.nyc/12u?s=y) |
-| 2026-10-30 | **Dryft** | Member of Technical Staff Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/12Q?s=y) |
-| 2026-10-30 | **DriveWealth** | Engineering Intern, AI Consulting Associate Program (AI CAP) | Chicago, IL | [Apply](https://go.vansh.nyc/12O?s=y) |
-| 2026-10-30 | **DriveWealth** | Product Owner Intern, AI Consulting Associate Program (AI CAP) | Chicago, IL | [Apply](https://go.vansh.nyc/12P?s=y) |
-| 2026-10-30 | **Dow Jones** | Software Engineering Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/10X?s=y) |
-| 2026-10-30 | **Datacor** | AI Engineer Intern | Remote, United States | [Apply](https://go.vansh.nyc/12N?s=y) |
-| 2026-10-30 | **Creatify Lab** | Software Engineer Intern | Mountain View, CA | [Apply](https://go.vansh.nyc/12M?s=y) |
-| 2026-10-30 | **Cowboy Space** | Software Engineering Intern | San Carlos, CA | [Apply](https://go.vansh.nyc/12L?s=y) |
-| 2026-10-30 | **Corgan** | Software Development Intern | Dallas, TX | [Apply](https://go.vansh.nyc/12K?s=y) |
-| 2026-10-30 | **Context** | Intern | San Francisco, CA | [Apply](https://go.vansh.nyc/12J?s=y) |
-| 2026-10-30 | **Cohen & Steers** | Associate Intern, Information Security | New York, NY, NY | [Apply](https://go.vansh.nyc/12I?s=y) |
-| 2026-10-30 | **Cloudflare** | Product Manager Intern | Austin, TX | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8274790) |
-| 2026-10-30 | **Clay** | Software Engineering Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/12H?s=y) |
-| 2026-10-30 | **Chubb** | Technology Intern | Philadelphia, PA | [Apply](https://go.vansh.nyc/12G?s=y) |
-| 2026-10-30 | **Carnegie Mellon University** | Enabling Mission Capability at Scale Intern | Pittsburgh, PA | [Apply](https://go.vansh.nyc/110?s=y) |
-| 2026-10-30 | **Carnegie Mellon University** | Enabling Mission Capability at Scale Intern | Pittsburgh, PA | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
-| 2026-10-30 | **Capstone Investment Advisors** | Execution Tech Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/12F?s=y) |
-| 2026-10-30 | **Cadillac Formula 1 Team** | Aerodynamics AI Industrial Placement Intern | Indianapolis, IN | [Apply](https://go.vansh.nyc/11b?s=y) |
-| 2026-10-30 | **C&S Wholesale Grocers** | IS Intern, Data Analytics & Data Science | Edison, NJ | [Apply](https://go.vansh.nyc/12E?s=y) |
-| 2026-10-30 | **Braze** | Software Engineering Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/12D?s=y) |
-| 2026-10-30 | **Boston Scientific** | Software Test Engineer Intern | Waltham, MA | [Apply](https://go.vansh.nyc/11g?s=y) |
-| 2026-10-30 | **Barclays** | Client Data & Engineering Group Summer Intern - Chief Client Office | New York, NY | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Chief-Client-Office---Client-Data---Engineering-Group-Summer-Internship-Program-2027-New-York-City_JR-0000137731) |
-| 2026-10-30 | **Barclays** | Chief Client Office Intern, Client Data & Engineering Group | New York, NY, NY | [Apply](https://go.vansh.nyc/10x?s=y) |
-| 2026-10-30 | **Astronics** | Software Engineer Intern | Kirkland, WA | [Apply](https://go.vansh.nyc/12C?s=y) |
-| 2026-10-30 | **Arista Networks** | Software Engineer Intern, C/C++ | Remote, United States | [Apply](https://go.vansh.nyc/12B?s=y) |
-| 2026-10-30 | **Architect Labs** | Member of Technical Staff Intern, Research | Palo Alto, CA | [Apply](https://go.vansh.nyc/12A?s=y) |
-| 2026-10-30 | **Arcesium** | Software Engineer Intern | New York, NY, NY | [Apply](https://go.vansh.nyc/12z?s=y) |
-| 2026-10-30 | **AXA** | Underwriting Data & Analytics Intern | New York, NY | [Apply](https://careers.axa.com/jobs/25498) |
-| 2026-10-30 | **ADT** | Technology & Engineering Intern | Boca Raton, FL | [Apply](https://go.vansh.nyc/12y?s=y) |
 
-*Total Active Opportunities: 2197*
+*Total Active Opportunities: 2101*
