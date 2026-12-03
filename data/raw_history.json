@@ -120770,5 +120770,1611 @@
     "is_closed": true,
     "date_posted": "2026-07-24",
     "source": "vanshb03"
+  },
+  {
+    "company": "GoFundMe",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "link": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "role": "Software Engineer Intern - Connected Systems",
+    "locations": [
+      "Palo Alto, CA",
+      "Irvine, CA"
+    ],
+    "link": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Hyundai Motor Company",
+    "role": "UX Prototype Intern",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "link": "https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-(Internship-Summer-2027)-CA-92618/1455403700",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Staples",
+    "role": "Software Engineer Intern - Enterprise Product & Pricing Platforms",
+    "locations": [
+      "Framingham, MA"
+    ],
+    "link": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Synopsys",
+    "role": "Computational Mechanics & Meshing Intern",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "link": "https://synopsys.avature.net/careers/JobDetail/19909",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Synopsys",
+    "role": "R&D Intern - Hav",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "link": "https://synopsys.avature.net/careers/JobDetail/19943",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Tesla",
+    "role": "CAE Engineer Intern - Drive Systems",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "link": "https://www.tesla.com/careers/search/job/291767",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Podium",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Lehi, UT"
+    ],
+    "link": "https://job-boards.greenhouse.io/podium81/jobs/8396524",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Intuitive Surgical",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "link": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Texas Capital Bank",
+    "role": "Technology Intern",
+    "locations": [
+      "Richardson, TX"
+    ],
+    "link": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "T-Mobile",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Overland Park, KS"
+    ],
+    "link": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ383981",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "T-Mobile",
+    "role": "Software Engineering Intern",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "link": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Northrop Grumman",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Chandler, AZ"
+    ],
+    "link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Chandler/XMLNAME-2027-Software-Engineering-Intern---Chandler-AZ_R10262806-1",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "M&T Bank",
+    "role": "Technology Intern",
+    "locations": [
+      "Buffalo, NY"
+    ],
+    "link": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Deep Learning Software Engineer Intern",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "simplify"
+  },
+  {
+    "company": "ASML",
+    "role": "Operational Efficiency Engineer Intern",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "simplify"
+  },
+  {
+    "company": "Staples",
+    "role": "Print & Marketing Services Intern",
+    "locations": [
+      "Framingham, MA"
+    ],
+    "link": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "State Street",
+    "role": "Liquidity Product Intern - Liquidity Product Team",
+    "locations": [
+      "Boston, MA"
+    ],
+    "link": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Roche",
+    "role": "Product Definition Intern - Multiple Teams",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Philips",
+    "role": "MBA Marketing Intern",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Arch Capital Group",
+    "role": "Digital Product Management Intern",
+    "locations": [
+      "Greensboro, NC"
+    ],
+    "link": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Insulet",
+    "role": "Product Management Intern",
+    "locations": [
+      "Massachusetts"
+    ],
+    "link": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Management--June---August-2027--Hybrid-_REQ-2026-18170",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "simplify"
+  },
+  {
+    "company": "Shamrock Foods Company",
+    "role": "Data Science Intern - Workforce Intelligence",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "link": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Samsung Research America",
+    "role": "AI Wireless Research Intern",
+    "locations": [
+      "Berkeley Heights, NJ"
+    ],
+    "link": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "GoFundMe",
+    "role": "Machine Learning Engineer Intern",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "link": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "7-Eleven",
+    "role": "Customer Insights Intern",
+    "locations": [
+      "Irving, TX"
+    ],
+    "link": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Bosch Home Comfort",
+    "role": "AI Research Intern",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Langan Engineering & Environmental Services",
+    "role": "GIS Intern Co-op - GIS",
+    "locations": [
+      "Denver, CO"
+    ],
+    "link": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Langan Engineering & Environmental Services",
+    "role": "GIS Intern Co-op - GIS",
+    "locations": [
+      "Philadelphia, PA"
+    ],
+    "link": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Langan Engineering & Environmental Services",
+    "role": "GIS Intern Co-op - GIS",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "link": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "AbbVie",
+    "role": "Biologics Analytical R&D Intern - Multiple Teams",
+    "locations": [
+      "North Chicago, IL"
+    ],
+    "link": "https://jobs.smartrecruiters.com/AbbVie/3743990017189496",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Calico Labs",
+    "role": "Machine Learning for Molecule Design Intern",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "link": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Calico Labs",
+    "role": "Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "link": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Calico Labs",
+    "role": "Machine Learning and Genomics Intern",
+    "locations": [
+      "South San Francisco, CA"
+    ],
+    "link": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Intuitive Surgical",
+    "role": "Medical Imaging Intern",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "link": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Withum",
+    "role": "Technology Innovation Intern",
+    "locations": [
+      "Hanover, NJ",
+      "New York, NY"
+    ],
+    "link": "https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Tapestry",
+    "role": "Data Analyst Intern",
+    "locations": [
+      "Jacksonville, FL"
+    ],
+    "link": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Revelyst",
+    "role": "Marketing Analyst Intern",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "link": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Raymond James Financial",
+    "role": "Technology Summer Associate Intern",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "link": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Technology-Summer-Associate---Pittsburgh--PA_R-0013984",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Raymond James Financial",
+    "role": "Enterprise Data Office Summer Associate Intern",
+    "locations": [
+      "Pittsburgh, PA"
+    ],
+    "link": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesEarlyCareers/job/Pittsburgh-Pennsylvania---United-States/XMLNAME-2027-TriState-Capital---Enterprise-Data-Office-Summer-Associate---Pittsburgh--PA_R-0013980",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "RaceTrac",
+    "role": "Operation Data and Analytics Intern",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "link": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Software Engineer Intern - AI Inference Systems",
+    "locations": [
+      "Remote in Canada"
+    ],
+    "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Atlassian",
+    "role": "Financial Data Analyst Intern",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "link": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Arkansas Blue Cross",
+    "role": "Data Integration Developer Intern",
+    "locations": [
+      "Little Rock, AR"
+    ],
+    "link": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "The Hartford",
+    "role": "Model & AI Risk Management Intern",
+    "locations": [
+      "Hartford, CT"
+    ],
+    "link": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "simplify"
+  },
+  {
+    "company": "Diamond Foundry",
+    "role": "Device Engineering Intern",
+    "locations": [
+      "South San Francisco, CA",
+      "Stanford, CA"
+    ],
+    "link": "https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a/apply",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Tesla",
+    "role": "Electronic Design Engineer Intern - Electronic Systems - Vehicle Engineering",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "link": "https://www.tesla.com/careers/search/job/291570",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Garmin",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Olathe, KS"
+    ],
+    "link": "https://careers.garmin.com/jobs/23236&lang=en-us",
+    "is_closed": false,
+    "date_posted": "2026-12-03",
+    "source": "simplify"
+  },
+  {
+    "company": "Tesla",
+    "role": "Hardware Validation Engineer Intern",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "link": "https://www.tesla.com/careers/search/job/291638",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Tesla",
+    "role": "Hardware Validation Engineer Intern - Optimus",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "link": "https://www.tesla.com/careers/search/job/291556",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Tesla",
+    "role": "Test Engineer Intern - Vehicle Engineering",
+    "locations": [
+      "Palo Alto, CA",
+      "Fremont, CA",
+      "California"
+    ],
+    "link": "https://www.tesla.com/careers/search/job/291555",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Intuitive Surgical",
+    "role": "Embedded Software Engineer Intern",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "link": "https://jobs.smartrecruiters.com/Intuitive/744000164668489",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Sygaldry Technologies",
+    "role": "Quantum Hardware Intern",
+    "locations": [
+      "Ann Arbor, MI"
+    ],
+    "link": "https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Sierra Space",
+    "role": "Intern Test Engineering - Test Engineering",
+    "locations": [
+      "Durham, NC",
+      "Louisville, CO"
+    ],
+    "link": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Shield AI",
+    "role": "Electrical Engineering Co-op - Electrical Engineering - Hardware Test",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "link": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "RTX",
+    "role": "Engineer Intern - Agile Software Development",
+    "locations": [
+      "East Hartford, CT"
+    ],
+    "link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "RTX",
+    "role": "Electrical Engineer Intern",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-E01--2000-E-El-Segundo-Blvd--BLDG-E01/Electrical-Engineering-Intern--Summer-2027-_01892756",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Rivet Industries",
+    "role": "Hardware Engineer Intern",
+    "locations": [
+      "San Jose, CA",
+      "Bellevue, WA"
+    ],
+    "link": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Boston Dynamics",
+    "role": "Electrical Engineer Co-op",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "link": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "simplify"
+  },
+  {
+    "company": "Applied Materials",
+    "role": "Quantum Technology Engineer Intern",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "link": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "simplify"
+  },
+  {
+    "company": "Synopsys",
+    "role": "R&D Intern, Hav",
+    "locations": [
+      "Sunnyvale",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1Pw?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Staples",
+    "role": "Software Engineer Intern, Enterprise Product & Pricing Platforms",
+    "locations": [
+      "Framingham",
+      "MA"
+    ],
+    "link": "https://go.vansh.nyc/1PA?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "role": "Software Engineer Intern, Connected Systems",
+    "locations": [
+      "Palo Alto",
+      "CA",
+      "Irvine",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1PM?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Rivian and Volkswagen Group Technologies",
+    "role": "Software Engineering Intern, Applications, Infotainment & Mobile",
+    "locations": [
+      "Irvine",
+      "CA",
+      "Palo Alto",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1PK?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "RFA Engineering Dubuque Office",
+    "role": "Software Engineering Intern",
+    "locations": [
+      "Dubuque",
+      "IA"
+    ],
+    "link": "https://go.vansh.nyc/1PJ?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Qualitest",
+    "role": "AI & Data Center of Excellence Intern",
+    "locations": [
+      "Santa Clara",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1Pz?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Qualcomm",
+    "role": "AI/ML Research Intern, Autonomous Agents",
+    "locations": [
+      "Markham"
+    ],
+    "link": "https://go.vansh.nyc/1PI?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Podium",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Lehi",
+      "UT"
+    ],
+    "link": "https://go.vansh.nyc/1PG?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Mayo Clinic",
+    "role": "Computational Pathology and AI Intern",
+    "locations": [
+      "Rochester",
+      "MN"
+    ],
+    "link": "https://go.vansh.nyc/1PH?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "GoFundMe",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "San Francisco",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1PN?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "General Dynamics Mission Systems, Inc.",
+    "role": "Data Engineering and Analytics Intern",
+    "locations": [
+      "Scottsdale",
+      "AZ"
+    ],
+    "link": "https://go.vansh.nyc/1PP?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "General Dynamics Mission Systems, Inc.",
+    "role": "Cybersecurity Defense and Resilience Intern",
+    "locations": [
+      "Scottsdale",
+      "AZ"
+    ],
+    "link": "https://go.vansh.nyc/1Pl?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Garmin International",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Olathe",
+      "KS"
+    ],
+    "link": "https://go.vansh.nyc/1Pt?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Ericsson",
+    "role": "Cybersecurity Intern",
+    "locations": [
+      "Plano",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1Pp?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Eli Lilly and Company",
+    "role": "Technology Intern",
+    "locations": [
+      "Indianapolis",
+      "IN",
+      "Boston",
+      "MA",
+      "Kenosha",
+      "WI"
+    ],
+    "link": "https://go.vansh.nyc/1Pf?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Eli Lilly and Company",
+    "role": "Customer Insights & Analytics Data Engineering Intern",
+    "locations": [
+      "Indianapolis",
+      "IN"
+    ],
+    "link": "https://go.vansh.nyc/1Pg?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Eaton",
+    "role": "Software Quality Assurance Intern",
+    "locations": [
+      "Brossard"
+    ],
+    "link": "https://go.vansh.nyc/1Pn?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Eaton",
+    "role": "Software Development Intern",
+    "locations": [
+      "Brossard"
+    ],
+    "link": "https://go.vansh.nyc/1Po?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Celestica",
+    "role": "Development Engineer Intern",
+    "locations": [
+      "San Jose",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1PB?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-02",
+    "source": "vanshb03"
+  },
+  {
+    "company": "W.R. Berkley",
+    "role": "Data Science Intern",
+    "locations": [
+      "Chesterfield",
+      "MO"
+    ],
+    "link": "https://go.vansh.nyc/1Pu?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Vibrantz Technologies",
+    "role": "Business Intelligence Intern",
+    "locations": [
+      "Houston",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1Pb?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Verition Group",
+    "role": "Technology Intern",
+    "locations": [
+      "Chicago",
+      "CT"
+    ],
+    "link": "https://go.vansh.nyc/1OY?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "TRC Companies",
+    "role": "Data Science Intern",
+    "locations": [
+      "Exton",
+      "PA"
+    ],
+    "link": "https://go.vansh.nyc/1P1?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Royal Electric Company",
+    "role": "Cybersecurity Intern",
+    "locations": [
+      "Sacramento",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1OK?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "RaceTrac",
+    "role": "Operation Data and Analytics Intern",
+    "locations": [
+      "Atlanta",
+      "GA"
+    ],
+    "link": "https://go.vansh.nyc/1Pk?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Publicis Groupe",
+    "role": "Software Engineering Intern",
+    "locations": [
+      "Irving",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1P2?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Publicis Groupe",
+    "role": "Software Engineering Intern",
+    "locations": [
+      "Chicago",
+      "IL"
+    ],
+    "link": "https://go.vansh.nyc/1P3?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "OpenSesame",
+    "role": "AI Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "link": "https://go.vansh.nyc/1OH?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Software Engineer Intern, AI Inference Systems",
+    "locations": [
+      "Remote"
+    ],
+    "link": "https://go.vansh.nyc/1PF?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "M&T Bank",
+    "role": "Technology Intern",
+    "locations": [
+      "Buffalo",
+      "NY"
+    ],
+    "link": "https://go.vansh.nyc/1PE?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "John Deere",
+    "role": "Part-Time Student Intern, Data Science and Analytics",
+    "locations": [
+      "Urbandale",
+      "IA",
+      "Austin",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1P0?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "ISO New England",
+    "role": "Student Intern, Market Analysis Tool",
+    "locations": [
+      "Holyoke",
+      "MA"
+    ],
+    "link": "https://go.vansh.nyc/1OX?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "IPConfigure",
+    "role": "Quality Assurance Intern, Browser-based Video Surveillance System",
+    "locations": [
+      "Norfolk",
+      "VA"
+    ],
+    "link": "https://go.vansh.nyc/1OT?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Integration Innovation (i3)",
+    "role": "Cybersecurity Intern",
+    "locations": [
+      "Huntsville",
+      "AL"
+    ],
+    "link": "https://go.vansh.nyc/1OZ?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Hunton Group",
+    "role": "Building Automation System Graphics Engineer Intern",
+    "locations": [
+      "Houston",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1Pd?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Hook Music",
+    "role": "AI Music Research Intern",
+    "locations": [
+      "Remote",
+      "United States"
+    ],
+    "link": "https://go.vansh.nyc/1OQ?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Hook Music",
+    "role": "QA Intern",
+    "locations": [
+      "New York, NY",
+      "NY"
+    ],
+    "link": "https://go.vansh.nyc/1OR?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Gd Ais",
+    "role": "Network Developer Intern",
+    "locations": [
+      "Scottsdale",
+      "AZ"
+    ],
+    "link": "https://go.vansh.nyc/1Pj?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "First PREMIER Bank",
+    "role": "Software Development Intern",
+    "locations": [
+      "Sioux Falls",
+      "SD"
+    ],
+    "link": "https://go.vansh.nyc/1Ph?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Esri",
+    "role": "ArcGIS Product Engineering Intern",
+    "locations": [
+      "Redlands",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1OV?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Esri",
+    "role": "Software Development Intern",
+    "locations": [
+      "Redlands",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1OW?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Emerson Electric",
+    "role": "Hardware Engineering Intern, Digital",
+    "locations": [
+      "Austin",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1Pi?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Celestica",
+    "role": "Development Engineer Intern",
+    "locations": [
+      "Austin",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1OM?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Calpion/Plutus Health",
+    "role": "AI Engineering Intern, Python & Agentic AI",
+    "locations": [
+      "Dallas",
+      "TX"
+    ],
+    "link": "https://go.vansh.nyc/1OS?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Bank of China USA",
+    "role": "Information/Cybersecurity Intern, ADC/RSD",
+    "locations": [
+      "New York, NY",
+      "NY"
+    ],
+    "link": "https://go.vansh.nyc/1ON?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Atlassian",
+    "role": "Financial Data Analyst Intern",
+    "locations": [
+      "San Francisco",
+      "CA"
+    ],
+    "link": "https://go.vansh.nyc/1Py?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "AQR Capital Management",
+    "role": "Arbitrage Micro-Intern",
+    "locations": [
+      "Greenwich",
+      "CT"
+    ],
+    "link": "https://go.vansh.nyc/1OU?s=y",
+    "is_closed": false,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "NVIDIA",
+    "role": "Deep Learning Software Engineer Intern",
+    "locations": [
+      "Remote"
+    ],
+    "link": "https://go.vansh.nyc/1Pe?s=y",
+    "is_closed": false,
+    "date_posted": "2026-11-30",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Koch Industries",
+    "role": "Molex Digital Intern",
+    "locations": [
+      "Lisle",
+      "IL"
+    ],
+    "link": "https://go.vansh.nyc/1OJ?s=y",
+    "is_closed": false,
+    "date_posted": "2026-11-30",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Schneider Electric",
+    "role": "Digital Security Intern",
+    "locations": [
+      "Boston",
+      "MA"
+    ],
+    "link": "https://go.vansh.nyc/1OI?s=y",
+    "is_closed": false,
+    "date_posted": "2026-11-29",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Tensordyne",
+    "role": "System Software Intern, Embedded",
+    "locations": [
+      "Sunnyvale",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-12-01",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "role": "Engineer/Analyst Intern, ISRT and BMC2 Applications",
+    "locations": [
+      "Laurel",
+      "MD"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-30",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Nucor",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Rock Hill",
+      "SC"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-29",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Mariner Finance",
+    "role": ".NET Developer Intern",
+    "locations": [
+      "Nottingham",
+      "MD"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-29",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Clera",
+    "role": "Product Engineer Intern, Mobile",
+    "locations": [
+      "United States"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-26",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Reach Labs",
+    "role": "Hardware Prototyping Intern",
+    "locations": [
+      "Redwood City",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-24",
+    "source": "vanshb03"
+  },
+  {
+    "company": "ViaSat",
+    "role": "Embedded Software Engineer Intern",
+    "locations": [
+      "Tempe",
+      "AZ"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-23",
+    "source": "vanshb03"
+  },
+  {
+    "company": "ViaSat",
+    "role": "Embedded Software Engineer Intern, Government",
+    "locations": [
+      "Tempe",
+      "AZ"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-23",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Noblis",
+    "role": "Data Innovations Intern",
+    "locations": [
+      "Springfield",
+      "VA",
+      "Reston",
+      "VA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-23",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Neros Technologies",
+    "role": "Firmware/Embedded Software Engineer Intern",
+    "locations": [
+      "Torrance",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-21",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Airbnb",
+    "role": "Software Engineering Intern",
+    "locations": [
+      "San Francisco",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-17",
+    "source": "vanshb03"
+  },
+  {
+    "company": "NBCUniversal",
+    "role": "Digital Transformation AR/VR Intern",
+    "locations": [
+      "Universal City",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-16",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Cintas",
+    "role": "IT OT Software Engineer Intern",
+    "locations": [
+      "Mason",
+      "OH"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-12",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "role": "Reverse Engineer Intern, Offensive Cyber Capabilities",
+    "locations": [
+      "United States"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-11",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Johns Hopkins Applied Physics Laboratory",
+    "role": "AI & Data Science Intern, Analytic Capabilities",
+    "locations": [
+      "United States"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-11",
+    "source": "vanshb03"
+  },
+  {
+    "company": "CarGurus",
+    "role": "Product Data Analyst Intern",
+    "locations": [
+      "Boston",
+      "MA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-11",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Penn Engineering",
+    "role": "AI & Data Intern",
+    "locations": [
+      "United States"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-10",
+    "source": "vanshb03"
+  },
+  {
+    "company": "CarGurus",
+    "role": "Data Governance Engineer Intern",
+    "locations": [
+      "Boston",
+      "MA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-10",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Johns Hopkins APL",
+    "role": "AI & Data Science Intern, Analytic Capabilities",
+    "locations": [
+      "Laurel",
+      "MD"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-09",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Framatome",
+    "role": "AI and Software Innovation Intern",
+    "locations": [
+      "Lynchburg",
+      "VA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-07",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Red Wing Shoe Company",
+    "role": "Data and Analytics Intern",
+    "locations": [
+      "Red Wing",
+      "MN"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-11-05",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Filevine",
+    "role": "Security Specialist Intern",
+    "locations": [
+      "Salt Lake City",
+      "UT"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-10-27",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Inversion Space",
+    "role": "AI & Internal Tools Software Engineer Intern",
+    "locations": [
+      "Playa Vista",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-10-19",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Zoox",
+    "role": "Freeways Data Evaluation Intern",
+    "locations": [
+      "Foster City",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-10-14",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Strada",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "San Francisco",
+      "CA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-10-07",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Navy Federal",
+    "role": "Associate Data Engineer Intern",
+    "locations": [
+      "Vienna",
+      "VA"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-09-08",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Garmin",
+    "role": "Software Engineer Intern",
+    "locations": [
+      "Olathe",
+      "KS"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-08-24",
+    "source": "vanshb03"
+  },
+  {
+    "company": "Jump Trading Group",
+    "role": "Campus UI Software Engineer Intern",
+    "locations": [
+      "Chicago",
+      "IL"
+    ],
+    "link": "",
+    "is_closed": true,
+    "date_posted": "2026-07-09",
+    "source": "vanshb03"
   }
 ]
